@@ -1,0 +1,7 @@
+variables:
+  catalog_name:
+    default: gizmobox
+  schema:
+    default: bronze
+  table:
+    default: payments
